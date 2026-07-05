@@ -1,6 +1,6 @@
 # Role-aware Task Prompt Adaptation
 
-这是一个我自己做实验用的轻量级多智能体代码生成研究项目，用来验证：
+这是一个小周自己做实验用的轻量级多智能体代码生成研究项目，用来验证：
 
 > 在层级式多智能体系统中，Manager 给不同 Sub-Agent 分发任务时，是否应该根据角色生成不同内容、不同粒度和不同格式的 prompt。
 
@@ -103,7 +103,6 @@ OPENAI_MODEL=your-model-name
 python main.py --strategy all --provider openai --limit 5 --output_dir results_api
 ```
 
-真实 API key 不要提交到仓库。
 
 ## 测试
 
