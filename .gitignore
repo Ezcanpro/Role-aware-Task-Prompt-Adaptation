@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/detail_*.json
+results/detail_*.csv
+results/prompts_*.jsonl
+results/run_log.md
+results/summary.csv
+results/summary.json
+results/comparison_table.md
+results/conclusion.md

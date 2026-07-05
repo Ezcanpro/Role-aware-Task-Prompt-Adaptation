@@ -1,0 +1,112 @@
+[
+  {
+    "task_id": "task_001",
+    "title": "Two Sum",
+    "prompt": "Write a function two_sum(nums, target) that returns indices of two numbers such that they add up to target.",
+    "function_name": "two_sum",
+    "entry_point": "two_sum",
+    "signature": "def two_sum(nums, target):",
+    "tests": ["assert two_sum([2, 7, 11, 15], 9) == [0, 1]", "assert two_sum([3, 2, 4], 6) == [1, 2]", "assert two_sum([3, 3], 6) == [0, 1]"],
+    "edge_cases": ["duplicates", "no valid pair should return an empty list"],
+    "algorithm_idea": "Use a hash map from value to index while scanning the list."
+  },
+  {
+    "task_id": "task_002",
+    "title": "Palindrome String",
+    "prompt": "Write a function is_palindrome(s) that returns True if s is a palindrome, ignoring case and non-alphanumeric characters.",
+    "function_name": "is_palindrome",
+    "entry_point": "is_palindrome",
+    "signature": "def is_palindrome(s):",
+    "tests": ["assert is_palindrome('A man, a plan, a canal: Panama') is True", "assert is_palindrome('race a car') is False", "assert is_palindrome('') is True"],
+    "edge_cases": ["empty string", "punctuation", "mixed case"],
+    "algorithm_idea": "Normalize to lowercase alphanumeric characters and compare with its reverse."
+  },
+  {
+    "task_id": "task_003",
+    "title": "Factorial",
+    "prompt": "Write a function factorial(n) that returns n factorial for a non-negative integer n.",
+    "function_name": "factorial",
+    "entry_point": "factorial",
+    "signature": "def factorial(n):",
+    "tests": ["assert factorial(0) == 1", "assert factorial(1) == 1", "assert factorial(5) == 120"],
+    "edge_cases": ["zero", "one", "negative input should raise ValueError"],
+    "algorithm_idea": "Iteratively multiply integers from 2 to n."
+  },
+  {
+    "task_id": "task_004",
+    "title": "Fibonacci",
+    "prompt": "Write a function fibonacci(n) that returns the nth Fibonacci number where fibonacci(0) is 0 and fibonacci(1) is 1.",
+    "function_name": "fibonacci",
+    "entry_point": "fibonacci",
+    "signature": "def fibonacci(n):",
+    "tests": ["assert fibonacci(0) == 0", "assert fibonacci(1) == 1", "assert fibonacci(7) == 13"],
+    "edge_cases": ["zero", "one", "negative input should raise ValueError"],
+    "algorithm_idea": "Use an iterative dynamic update with two variables."
+  },
+  {
+    "task_id": "task_005",
+    "title": "Reverse String",
+    "prompt": "Write a function reverse_string(s) that returns the reversed string.",
+    "function_name": "reverse_string",
+    "entry_point": "reverse_string",
+    "signature": "def reverse_string(s):",
+    "tests": ["assert reverse_string('abc') == 'cba'", "assert reverse_string('') == ''", "assert reverse_string('level') == 'level'"],
+    "edge_cases": ["empty string", "single character"],
+    "algorithm_idea": "Use Python slicing."
+  },
+  {
+    "task_id": "task_006",
+    "title": "Count Vowels",
+    "prompt": "Write a function count_vowels(s) that returns the number of vowels in a string.",
+    "function_name": "count_vowels",
+    "entry_point": "count_vowels",
+    "signature": "def count_vowels(s):",
+    "tests": ["assert count_vowels('hello') == 2", "assert count_vowels('HELLO') == 2", "assert count_vowels('xyz') == 0"],
+    "edge_cases": ["uppercase vowels", "empty string", "no vowels"],
+    "algorithm_idea": "Count characters whose lowercase form is in a vowel set."
+  },
+  {
+    "task_id": "task_007",
+    "title": "Remove Duplicates",
+    "prompt": "Write a function remove_duplicates(nums) that returns a list with duplicates removed while preserving the original order.",
+    "function_name": "remove_duplicates",
+    "entry_point": "remove_duplicates",
+    "signature": "def remove_duplicates(nums):",
+    "tests": ["assert remove_duplicates([1, 2, 2, 3, 1]) == [1, 2, 3]", "assert remove_duplicates([]) == []", "assert remove_duplicates([1, 1, 1]) == [1]"],
+    "edge_cases": ["empty list", "all duplicates", "already unique"],
+    "algorithm_idea": "Track seen values in a set and append unseen values."
+  },
+  {
+    "task_id": "task_008",
+    "title": "Binary Search",
+    "prompt": "Write a function binary_search(nums, target) that returns the index of target in sorted nums, or -1 if not found.",
+    "function_name": "binary_search",
+    "entry_point": "binary_search",
+    "signature": "def binary_search(nums, target):",
+    "tests": ["assert binary_search([1, 2, 3, 4, 5], 4) == 3", "assert binary_search([1, 2, 3, 4, 5], 6) == -1", "assert binary_search([], 1) == -1"],
+    "edge_cases": ["empty list", "target absent", "single item"],
+    "algorithm_idea": "Use left and right pointers and repeatedly halve the search interval."
+  },
+  {
+    "task_id": "task_009",
+    "title": "Merge Sorted Lists",
+    "prompt": "Write a function merge_sorted_lists(a, b) that merges two sorted lists into one sorted list.",
+    "function_name": "merge_sorted_lists",
+    "entry_point": "merge_sorted_lists",
+    "signature": "def merge_sorted_lists(a, b):",
+    "tests": ["assert merge_sorted_lists([1, 3, 5], [2, 4, 6]) == [1, 2, 3, 4, 5, 6]", "assert merge_sorted_lists([], [1, 2]) == [1, 2]", "assert merge_sorted_lists([1, 1], [1]) == [1, 1, 1]"],
+    "edge_cases": ["empty input", "duplicate values", "different lengths"],
+    "algorithm_idea": "Use two pointers and append remaining tail values."
+  },
+  {
+    "task_id": "task_010",
+    "title": "Maximum Subarray Sum",
+    "prompt": "Write a function max_subarray_sum(nums) that returns the maximum sum of a contiguous subarray.",
+    "function_name": "max_subarray_sum",
+    "entry_point": "max_subarray_sum",
+    "signature": "def max_subarray_sum(nums):",
+    "tests": ["assert max_subarray_sum([-2,1,-3,4,-1,2,1,-5,4]) == 6", "assert max_subarray_sum([1]) == 1", "assert max_subarray_sum([-3, -2, -5]) == -2"],
+    "edge_cases": ["all negative numbers", "single element", "empty list should return 0"],
+    "algorithm_idea": "Use Kadane's algorithm."
+  }
+]
